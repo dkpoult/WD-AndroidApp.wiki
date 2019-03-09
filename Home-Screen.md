@@ -1,7 +1,5 @@
 # Home Screen
 
-<img src="Images/home.jpeg" width="250">
-
 ## Features
 1. Gives the user access to [Course Linking](Course-Linking)
 1. Gives the user access to [Course Creation](Course-Creation)
@@ -11,3 +9,6 @@
 
 ## Upcoming
 1. Access to new application features
+
+## View
+<img src="Images/home.jpeg" width="250">
