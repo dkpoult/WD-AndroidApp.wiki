@@ -1,6 +1,5 @@
 # Application Flow
-## Login Screen
-Current App Flow:
+## View
 
 <img src="Images/appflow.jpeg" width="500">
 
