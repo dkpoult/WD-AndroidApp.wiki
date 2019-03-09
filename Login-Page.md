@@ -1,5 +1,4 @@
 # Login Page
-<img src="Images/login.jpeg" width="250">
 
 ## Features
 1. Gives the user access to home page if valid credentials are presented
@@ -9,3 +8,6 @@
 
 ## Notes
 1. Login screen is automatically "skipped" if there is a valid login token present
+
+## View
+<img src="Images/login.jpeg" width="250">
