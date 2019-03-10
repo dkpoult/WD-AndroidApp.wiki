@@ -1,8 +1,8 @@
 # Course Linking
 
 ## Features
-1. Links moodle course to the **WD** interface
-1. Displays android "toasts" based on outcome of action (Failed/Accepted/Networking Error)
+* Links moodle course to the **WD** interface
+* Displays android "toasts" based on outcome of action (Failed/Accepted/Networking Error)
 
 ## Notes
 * No back button, relies on android interface
