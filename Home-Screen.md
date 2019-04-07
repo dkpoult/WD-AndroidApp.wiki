@@ -3,6 +3,8 @@
 ## Features
 * Gives the user access to [Course Linking](Course-Linking)
 * Gives the user access to [Course Creation](Course-Creation)
+* Displays all enrolled courses with a brief description
+* Clicking on a course brief takes user to that courses specific [Course Display](Course-Displaying)
 
 ## Notes
 * If there was a valid login token, this screen is displayed first
@@ -11,4 +13,4 @@
 * Access to new application features
 
 ## View
-<img src="Images/home.jpeg" width="250">
+<img src="Images/homeScreen_2.jpeg" width="250">
