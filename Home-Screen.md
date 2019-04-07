@@ -3,6 +3,7 @@
 ## Features
 * Gives the user access to [Course Linking](Course-Linking)
 * Gives the user access to [Course Creation](Course-Creation)
+* Gives the user access to [Unregistered Courses](Unregistered-Courses)
 * Displays all enrolled courses with a brief description
 * Clicking on a course brief takes user to that courses specific [Course Display](Course-Displaying)
 
