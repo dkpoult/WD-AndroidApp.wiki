@@ -5,7 +5,7 @@
 * Gives the user access to voting on specific posts
 * Gives the user access to Commenting and the adding activity posts to the forum
 * Displays all posts in a forum
-* Clicking on a post displays the post and its comments
+* Clicking on a post displays the post and its comments and allows the course creator to lock posts
 
 ## Notes
 * To get to the post adding activity you need to pre-title your post
