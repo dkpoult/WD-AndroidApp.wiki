@@ -1,4 +1,4 @@
-# Sessions
+# Course Chat
 
 ## Features
 * Send messages per course live
