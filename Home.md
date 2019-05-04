@@ -24,8 +24,8 @@ The **WD** apps aim is to target assisting students with university life by intr
 * Extras
    * App to be available in different languages
 * External libraries
-   [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart)
-[StompProtocolAndroid](https://github.com/NaikSoftware/StompProtocolAndroid)
+   * [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart)
+   * [StompProtocolAndroid](https://github.com/NaikSoftware/StompProtocolAndroid)
 # Current Features
 * Logging in
 * Registering User
