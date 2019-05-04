@@ -28,3 +28,11 @@ The **WD** apps aim is to target assisting students with university life by intr
 * Registering User
 * Registering Course
 * Linking Courses
+* Viewing course info
+* Scheduling/viewing/editing sessions
+* Editing/creating course info
+* Course Forum
+* Course live chat
+* Push notifications / announcements
+* Survey creation/viewing/answer submission
+* User timetable
