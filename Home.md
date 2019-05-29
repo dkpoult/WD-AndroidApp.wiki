@@ -13,7 +13,7 @@ The **WD** apps aim is to target assisting students with university life by intr
    * Displaying class schedule
    * Updating a calendar and notifications about conflicts
    * Venue locating
-   * News Feed
+   * News Feed (Future release)
    * Announcements
    * User enrolement/registration
    * Displaying test schedules
