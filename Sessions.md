@@ -21,3 +21,4 @@
 <img src="Images/add_sessions.jpeg" width="250">
 <img src="Images/view_sessions.jpeg" width="250">
 <img src="Images/time_table.jpeg" width="250">
+<img src="Images/sessions_edit_sprint4.jpeg" width="250">
