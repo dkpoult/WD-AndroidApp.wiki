@@ -5,9 +5,14 @@
     * Venue location
     * Session frequency
     * Duration
-* Timetable Feature
+    * Cancellations
+
+* Timetable Feature:
+    * Shows cancelled sessions in red on the date, and shows test in red on the type:course view
+
 
 ## Notes
+* The timetable only shows sessions for the current week.
 
 ## Upcoming
 
