@@ -8,10 +8,9 @@
 * Clicking on a post displays the post and its comments and allows the course creator to lock posts
 
 ## Notes
-* To get to the post adding activity you need to pre-title your post
+* Currently not stored in local database, network required
 
 ## View
-<img src="Images/postCreation.jpeg" width="250">
-<img src="Images/titlePost.jpeg" width="250">
-<img src="Images/viewPost.jpeg" width="250">
-<img src="Images/viewPosts.jpeg" width="250">
+<img src="Images/forum_posts.jpeg" width="250">
+<img src="Images/course_forums.jpeg" width="250">
+<img src="Images/create_forum.jpeg" width="250">
