@@ -1,5 +1,7 @@
 # WD Android App Wiki
 [![Build Status](https://travis-ci.com/dkpoult/WD-AndroidApp.svg?branch=dev)](https://travis-ci.com/dkpoult/WD-AndroidApp.svg?branch=dev)
+
+[Documentation](https://drive.google.com/folderview?id=1OBho11xTH_UUEMoAbKwwiczdtmXXnsPa)
 # Overview
 The wits daily android-app provides an interface allowing students and lecturers to interact between each other and provide tools to encourage learning and administration.
 ## Moodle
