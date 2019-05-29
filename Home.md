@@ -23,7 +23,13 @@ The **WD** apps aim is to target assisting students with university life by intr
    * Creation of new specified **WD** course
    * Course editing
 * Extras
-   * App to be available in different languages
+   * App available in different languages:
+       * English
+       * Portuguese
+       * Zulu
+       * Xhosa
+       * Afrikaans
+       * French
 * External libraries
    * [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart)
    * [StompProtocolAndroid](https://github.com/NaikSoftware/StompProtocolAndroid)
@@ -32,6 +38,7 @@ The **WD** apps aim is to target assisting students with university life by intr
 * Registering User
 * Registering Course
 * Linking Courses
+* Language Changing
 * Viewing course info
 * Scheduling/viewing/editing sessions
 * Editing/creating course info
@@ -40,3 +47,4 @@ The **WD** apps aim is to target assisting students with university life by intr
 * Push notifications / announcements
 * Survey creation/viewing/answer submission
 * User timetable
+* Venue location
