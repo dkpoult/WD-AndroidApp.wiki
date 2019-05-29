@@ -3,6 +3,7 @@
 ## Features
 * Updating/Viewing/Deleting session information
     * Venue location
+        * The venue location now is autocomplete select-able from the current venue list
     * Session frequency
     * Duration
     * Cancellations
