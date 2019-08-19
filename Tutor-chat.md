@@ -1,10 +1,6 @@
-# TutorChat
+# Tutor Chat
 
 ## Features
 * Send messages per course live
 * Receive message per course live
-
-## Upcoming
-* Chat archive
-* Delete messages
-* Gif support
+* Hold a message to delete it
