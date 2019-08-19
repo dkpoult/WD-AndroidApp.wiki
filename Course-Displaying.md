@@ -7,6 +7,7 @@
   * Course Code
   * Course Description
 * Gives user access to announcements page
+* Gives user access to sync the moodle course with the API level course
 ## Notes
 * Any user can currently access announcements
 ## Upcoming
