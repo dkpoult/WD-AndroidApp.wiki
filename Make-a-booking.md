@@ -1,7 +1,7 @@
 # Bookable Session
 
 ## Features
-*First select the lecturer of the course you would like to book wits
+* First select the lecturer of the course you would like to book wits
 * Making a booking to a bookable session information
     * Venue location
     * Session frequency
