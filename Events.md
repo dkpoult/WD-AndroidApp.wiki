@@ -6,4 +6,5 @@
 
 ## Upcoming features
 
-*Upcoming features include showing a guide map of the event created by the event host.
+* Upcoming features include showing a guide map of the event created by the event host.
+* Allowing the event to be clicked and the venue to be displayed
