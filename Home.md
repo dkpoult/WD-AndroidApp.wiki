@@ -46,7 +46,7 @@ The **WD** apps aim is to target assisting students with university life by intr
 * Language Changing
 * [Viewing course info](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Displaying)
 * [Scheduling/viewing/editing sessions](https://github.com/dkpoult/WD-AndroidApp/wiki/Sessions)
-* Editing/creating course info
+* [Editing/creating course info](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Editing)
 * [Course Forum](https://github.com/dkpoult/WD-AndroidApp/wiki/Forum)
 * [Course live chat](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Chat)
 * [Push notifications / announcements](https://github.com/dkpoult/WD-AndroidApp/wiki/Announcements)
