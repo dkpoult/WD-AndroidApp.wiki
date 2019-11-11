@@ -36,24 +36,28 @@ The **WD** apps aim is to target assisting students with university life by intr
    * [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart)
    * [StompProtocolAndroid](https://github.com/NaikSoftware/StompProtocolAndroid)
 # Current Features
-* Logging in
-* Registering User
+* [Logging in](https://github.com/dkpoult/WD-AndroidApp/wiki/Login-Page)
+* [Home Page](https://github.com/dkpoult/WD-AndroidApp/wiki/Home-Screen)
+* [Viewing unregistered courses](https://github.com/dkpoult/WD-AndroidApp/wiki/Unregistered-Courses)
+* [Registering User](https://github.com/dkpoult/WD-AndroidApp/wiki/User-Registration)
 * Registering Course
-* Linking Courses
+* [Linking Courses](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Linking)
+* [Creating courses](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Creation)
 * Language Changing
-* Viewing course info
-* Scheduling/viewing/editing sessions
+* [Viewing course info](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Displaying)
+* [Scheduling/viewing/editing sessions](https://github.com/dkpoult/WD-AndroidApp/wiki/Sessions)
 * Editing/creating course info
-* Course Forum
-* Course live chat
+* [Course Forum](https://github.com/dkpoult/WD-AndroidApp/wiki/Forum)
+* [Course live chat](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Chat)
 * Push notifications / [announcements](https://github.com/dkpoult/WD-AndroidApp/wiki/Announcements)
-* Survey creation/viewing/answer submission
+* [Survey creation/viewing/answer submission](https://github.com/dkpoult/WD-AndroidApp/wiki/Surveys)
 * User timetable
+* [Permission setting](https://github.com/dkpoult/WD-AndroidApp/wiki/Permission-system)
 * Session creation such as LECTURES/LABS/TUTS
 * Venue location
-* Tutor specific live chat
-* Live questions feed
-* Venue viewer
-* Event viewer and step through event feature
-* Scheduling of bookable sessions such as CONSULTS/MEETINGS
-* Booking of a session for these specific bookable sessions
+* [Tutor specific live chat](https://github.com/dkpoult/WD-AndroidApp/wiki/Tutor-chat)
+* [Live questions feed](https://github.com/dkpoult/WD-AndroidApp/wiki/Live-Question)
+* [Venue viewer](https://github.com/dkpoult/WD-AndroidApp/wiki/Show-Venues)
+* [Event viewer and step through event feature](https://github.com/dkpoult/WD-AndroidApp/wiki/Events)
+* [Scheduling of bookable sessions such as CONSULTS/MEETINGS](https://github.com/dkpoult/WD-AndroidApp/wiki/Making-Bookable-Sessions)
+* [Booking of a session for these specific bookable sessions](https://github.com/dkpoult/WD-AndroidApp/wiki/Make-a-booking)
