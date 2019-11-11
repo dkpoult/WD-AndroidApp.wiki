@@ -3,7 +3,7 @@
 
 [Documentation](https://drive.google.com/folderview?id=1OBho11xTH_UUEMoAbKwwiczdtmXXnsPa)
 # Overview
-The wits daily android-app provides an interface allowing students and lecturers to interact between each other and provide tools to encourage learning and administration.
+The wits daily android-app provides an interface allowing students and lecturers to interact between each other and provide tools to encourage learning and administration. The app also provides some useful tools for every day use as well as some more specific features designed to assist admin staff and attendees during events.
 ## Moodle
 Moodle is a platform that allows the creation of personalized learning environments.
 ## Overall
@@ -17,7 +17,7 @@ The **WD** apps aim is to target assisting students with university life by intr
    * Venue locating
    * News Feed (Future release)
    * Announcements
-   * User enrolement/registration
+   * User enrollment/registration
    * Displaying test schedules
    * Venue allocation
 * Learning environment personalization
@@ -49,4 +49,11 @@ The **WD** apps aim is to target assisting students with university life by intr
 * Push notifications / announcements
 * Survey creation/viewing/answer submission
 * User timetable
+* Session creation such as LECTURES/LABS/TUTS
 * Venue location
+* Tutor specific live chat
+* Live questions feed
+* Venue viewer
+* Event viewer and step through event feature
+* Scheduling of bookable sessions such as CONSULTS/MEETINGS
+* Booking of a session for these specific bookable sessions
