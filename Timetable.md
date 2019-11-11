@@ -1,0 +1,2 @@
+# Timetable features:
+    * This shows [sessions](https://github.com/dkpoult/WD-AndroidApp/wiki/Sessions) and [bookable sessions](https://github.com/dkpoult/WD-AndroidApp/wiki/Making-Bookable-Sessions) for the current week starting Sunday ending Saturday.
