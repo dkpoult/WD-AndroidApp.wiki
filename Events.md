@@ -2,9 +2,8 @@
 
 ## Current Features
 
-* This feature is still in development, the groundwork to set it up will be released. So far it will just show a lost of available events.
+* The event step system allows you to run through an event flow and mark the procedures you complete. Note some steps are optional and be skipped, others have to be ticked complete before the next step may be performed
 
-## Upcoming features
+* Allows the event step to be clicked and the venue to be displayed
 
-* Upcoming features include showing a guide map of the event created by the event host.
-* Allowing the event to be clicked and the venue to be displayed
+# Images
