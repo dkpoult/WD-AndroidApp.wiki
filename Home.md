@@ -46,7 +46,7 @@ The **WD** apps aim is to target assisting students with university life by intr
 * Editing/creating course info
 * Course Forum
 * Course live chat
-* Push notifications / announcements
+* Push notifications / [announcements](https://github.com/dkpoult/WD-AndroidApp/wiki/Announcements)
 * Survey creation/viewing/answer submission
 * User timetable
 * Session creation such as LECTURES/LABS/TUTS
