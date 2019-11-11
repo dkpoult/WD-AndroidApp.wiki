@@ -43,7 +43,7 @@ The **WD** apps aim is to target assisting students with university life by intr
 * [Registering Course ](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Linking)
 * [Linking Courses](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Linking)
 * [Creating courses](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Creation)
-* Language Changing
+* [Language Changing and Dark Mode ](https://github.com/dkpoult/WD-AndroidApp/wiki/Preferences)
 * [Viewing course info](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Displaying)
 * [Scheduling/viewing/editing sessions](https://github.com/dkpoult/WD-AndroidApp/wiki/Sessions)
 * [Editing/creating course info](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Editing)
