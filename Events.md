@@ -9,8 +9,6 @@
 # Images
 
 <img src="Images/tt.jpeg" width="250">
-
-<img src="Images/event.jpeg" width="250">
 <img src="Images/event1.jpeg" width="250">
 <img src="Images/event3.jpeg" width="250">
 <img src="Images/event5.jpeg" width="250">
