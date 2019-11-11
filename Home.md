@@ -51,7 +51,7 @@ The **WD** apps aim is to target assisting students with university life by intr
 * [Course live chat](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Chat)
 * [Push notifications / announcements](https://github.com/dkpoult/WD-AndroidApp/wiki/Announcements)
 * [Survey creation/viewing/answer submission](https://github.com/dkpoult/WD-AndroidApp/wiki/Surveys)
-* User timetable
+* [User timetable](https://github.com/dkpoult/WD-AndroidApp/wiki/Timetable)
 * [Permission setting](https://github.com/dkpoult/WD-AndroidApp/wiki/Permission-system)
 * [Venue location](https://github.com/dkpoult/WD-AndroidApp/wiki/Venue)
 * [Tutor specific live chat](https://github.com/dkpoult/WD-AndroidApp/wiki/Tutor-chat)
