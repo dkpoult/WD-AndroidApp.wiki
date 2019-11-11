@@ -40,7 +40,7 @@ The **WD** apps aim is to target assisting students with university life by intr
 * [Home Page](https://github.com/dkpoult/WD-AndroidApp/wiki/Home-Screen)
 * [Viewing unregistered courses](https://github.com/dkpoult/WD-AndroidApp/wiki/Unregistered-Courses)
 * [Registering User](https://github.com/dkpoult/WD-AndroidApp/wiki/User-Registration)
-* Registering Course
+* [Registering Course ](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Linking)
 * [Linking Courses](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Linking)
 * [Creating courses](https://github.com/dkpoult/WD-AndroidApp/wiki/Course-Creation)
 * Language Changing
