@@ -3,4 +3,3 @@
 * This is accessible from the hamburger toolbar
 * This feature is still in development and can be extended for the future.
 
-# Images
